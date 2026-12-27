@@ -1,0 +1,5 @@
+# Programas compilados
+*.exe
+*.out
+*.o
+/xadrez
